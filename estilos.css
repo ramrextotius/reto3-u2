@@ -1,0 +1,81 @@
+/* Selector de elemento */
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #3c6aa2;
+}
+
+/* Selector de id */
+#contenedor-formulario {
+  width: 400px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Selector de clase */
+.titulo-formulario {
+  text-align: center;
+  color: #1e5ecd;
+  font-size: 36px;
+  margin-top:0px;
+  margin-bottom:10px;
+  line-height: 50px;
+}
+
+/* Campos del formulario */
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+input,
+textarea {
+  width: -webkit-fill-available;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Área de texto */
+textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* Sección de intereses */
+.intereses {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+.intereses label {
+  display: block;
+  margin-top: 5px;
+}
+
+/* Botón */
+.boton-registrarse {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background-color: #7b84fc;
+  color: #ffffff;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: "Nunito Sans", sans-serif;
+  text-transform:uppercase;
+  font-weight:700;
+  letter-spacing: 1.6px;
+}
+
+.boton-registrarse:hover {
+  background-color: #45a049;
+}
